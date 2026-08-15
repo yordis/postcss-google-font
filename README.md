@@ -1,3 +1,5 @@
+
+
 # PostCSS Google Font
 
 [PostCSS] plugin for import Google fonts.
@@ -8,7 +10,7 @@
   be wrapped out inside quotes or double quotes
 - **styles**: The styles of the font. Use the comma for separated multiples
   styles: `400,500,700italic`
-- **args** (optional): The dislpay and subset of the font:
+- **args** (optional): The display and subset of the font:
   `display=swap,subset=latin|latin-ext`
 
 ```css
